@@ -535,3 +535,24 @@ body.sticky-bottom-footer {
   border-radius: 0;
   background: #000;
 }
+.hero-profile {
+  display: grid;
+  gap: 20px;
+}
+.about-photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  height: auto;
+  object-fit: cover;
+  object-position: center 75%;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 14px;
+}
+@media (max-width: 760px) {
+  .hero-profile {
+    width: 100%;
+    max-width: 420px;
+    margin-inline: auto;
+  }
+}
