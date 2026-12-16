@@ -19,15 +19,16 @@ permalink: /
   </div>
   <div class="hero-profile">
     <img class="about-photo" src="{{ '/assets/img/arzan-louvre.png' | relative_url }}" alt="Arzan Katki in front of the Louvre pyramid in Paris" width="1280" height="1920">
-  <aside class="focus-panel" aria-label="Engineering interests and tools">
+ </div>
+</section>
+  <aside class="focus-panel about-focus" aria-label="Engineering interests and tools">
     <div class="panel-top"><span class="status-dot" aria-hidden="true"></span> Engineering focus</div>
     <div class="focus-item"><span>Design</span><strong>Mechanical systems</strong></div>
     <div class="focus-item"><span>Build</span><strong>CAD & fabrication</strong></div>
     <div class="focus-item"><span>Explore</span><strong>Automotive engineering</strong></div>
     <div class="tool-list"><span>SOLIDWORKS</span><span>Onshape</span><span>Python</span></div>
   </aside>
-  </div>
-</section>
+
 <section class="section-block" aria-labelledby="work-heading">
   <div class="section-heading"><h2 id="work-heading">Selected projects</h2><a href="{{ '/projects/' | relative_url }}">All projects ↗</a></div>
   {% for project in site.projects %}

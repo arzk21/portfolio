@@ -536,8 +536,9 @@ body.sticky-bottom-footer {
   background: #000;
 }
 .hero-profile {
-  display: grid;
-  gap: 20px;
+  width: 100%;
+  max-width: 320px;
+  justify-self: end;
 }
 .about-photo {
   display: block;
@@ -545,14 +546,36 @@ body.sticky-bottom-footer {
   aspect-ratio: 4 / 5;
   height: auto;
   object-fit: cover;
-  object-position: center 75%;
+  object-position: center 85%;
   border: 1px solid var(--global-divider-color);
-  border-radius: 14px;
+  border-radius: 12px;
+}
+.about-focus {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px 28px;
+  padding: 24px 28px;
+  margin-bottom: 52px;
+}
+.about-focus .panel-top,
+.about-focus .tool-list {
+  grid-column: 1 / -1;
+  margin: 0;
+}
+.about-focus .focus-item {
+  padding: 12px 0 18px;
+}
+.about-focus .focus-item strong {
+  font-size: 16px;
 }
 @media (max-width: 760px) {
   .hero-profile {
-    width: 100%;
-    max-width: 420px;
-    margin-inline: auto;
+    max-width: 300px;
+    justify-self: start;
+  }
+  .about-focus {
+    grid-template-columns: 1fr;
+    gap: 8px;
+    padding: 22px;
   }
 }
