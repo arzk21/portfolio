@@ -54,7 +54,7 @@ permalink: /projects/me-1670-solo/
 <section class="project-chapter" id="project-presentation">
 <h2>Project presentation</h2>
 
-<video controls playsinline preload="none" aria-label="final"><source src="https://prod-us-iad-media-public.portfolio.instructure.com/public-a353fc72-4249-406e-9ebc-0869bac7173a" type="video/mp4"></video>
+<video controls playsinline preload="metadata" aria-label="final"><source src="https://prod-us-iad-media-public.portfolio.instructure.com/public-a353fc72-4249-406e-9ebc-0869bac7173a" type="video/mp4"></video>
 </section>
 <section class="project-chapter" id="what-i-learned">
 <h2>What I learned</h2>
