@@ -1,35 +1,44 @@
 ---
-layout: about
-title: about
+layout: portfolio
+title: About
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
-
-profile:
-  align: right
-  image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
-  more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
-
-selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
-
-announcements:
-  enabled: true # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
-
-latest_posts:
-  enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
 ---
 
-Hello, I'm Arzan Katki, a mechanical engineering student at the Georgia Institute of Technology. I have a strong interest in automotive engineering, engine systems, and mechanical design.
-
-
-
-
-
+<section class="hero">
+  <div class="hero-copy">
+    <h1>Arzan Katki<span class="title-detail">Engineering Portfolio</span></h1>
+    <div class="hero-contact">
+      <span>Mechanical Engineering Freshman</span>
+      <a href="mailto:arzankatki@gmail.com">arzankatki@gmail.com ↗</a>
+    </div>
+    <p class="hero-description">I'm a mechanical engineering student at Georgia Tech interested in automotive engineering, engine systems, and mechanical design.</p>
+    <div class="actions">
+      <a class="button primary" href="{{ '/projects/' | relative_url }}">Explore projects <span aria-hidden="true">↗</span></a>
+      <a class="button secondary" href="{{ '/cv/' | relative_url }}">View CV</a>
+    </div>
+  </div>
+  <aside class="focus-panel" aria-label="Engineering interests and tools">
+    <div class="panel-top"><span class="status-dot" aria-hidden="true"></span> Engineering focus</div>
+    <div class="focus-item"><span>Design</span><strong>Mechanical systems</strong></div>
+    <div class="focus-item"><span>Build</span><strong>CAD & fabrication</strong></div>
+    <div class="focus-item"><span>Explore</span><strong>Automotive engineering</strong></div>
+    <div class="tool-list"><span>SOLIDWORKS</span><span>Onshape</span><span>Python</span></div>
+  </aside>
+</section>
+<section class="section-block" aria-labelledby="work-heading">
+  <div class="section-heading"><h2 id="work-heading">Selected projects</h2><a href="{{ '/projects/' | relative_url }}">All projects ↗</a></div>
+  {% for project in site.projects %}
+    <article class="project-card">
+      <div><h3>{{ project.title | escape }}</h3><p>{{ project.description | escape }}</p></div>
+      <a class="button secondary" href="{{ project.url | relative_url }}">View Project <span aria-hidden="true">↗</span></a>
+    </article>
+  {% endfor %}
+</section>
+<section class="section-block experience-section" aria-labelledby="background-heading">
+  <h2 id="background-heading">Engineering experience</h2>
+  <div class="experience-grid">
+    <article><h3>Electric vehicle fabrication</h3><p>I led a 30-member TSA team in designing and building two electric rally cars, designing frame components and teaching welding and workshop safety.</p></article>
+    <article><h3>Hands-on automotive work</h3><p>As an automotive technician trainee, I performed maintenance on more than 60 vehicles and assisted with engine and transmission replacements.</p></article>
+  </div>
+</section>
+<div class="contact-row"><a href="mailto:arzankatki@gmail.com">Email me ↗</a><a href="https://www.linkedin.com/in/arzan-katki/">LinkedIn ↗</a><a href="{{ '/assets/pdf/arzan-katki-cv.pdf' | relative_url }}">Download CV ↓</a></div>

@@ -1,0 +1,21 @@
+---
+layout: default
+---
+<link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}">
+<div class="portfolio">
+  {% unless page.permalink == '/' %}
+    <header class="page-heading">
+      <a class="back-link" href="{{ '/' | relative_url }}">← About me</a>
+      <h1>{{ page.title | escape }}</h1>
+      {% if page.description %}
+        <p>{{ page.description | escape }}</p>
+      {% endif %}
+    </header>
+  {% endunless %}
+  {{ content }}
+  {% if page.collection == 'projects' %}
+    <nav class="project-end" aria-label="Project navigation">
+      <a href="{{ '/projects/' | relative_url }}">← All projects</a>
+    </nav>
+  {% endif %}
+</div>
